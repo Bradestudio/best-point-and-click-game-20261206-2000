@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE LAST LIGHT — Nara &amp; the Keeper's Last Night</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="brand-mark">✦</span>
+      <span class="brand-name">THE LAST LIGHT</span>
+      <span class="brand-sub">Nara &amp; the Keeper's Last Night</span>
+    </div>
+    <div class="objective"><label>TONIGHT</label><span id="objective-text">Search the shore. Find what the keeper left.</span></div>
+    <div class="figures">
+      <div class="figure"><label>MOVES</label><b id="moves-text">0</b></div>
+      <div class="figure"><label>TIME</label><b id="time-text">00:00</b></div>
+      <button id="mute-button" type="button">🔊 Sound on</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <div id="scene-wrap">
+      <canvas id="scene" width="1280" height="720"></canvas>
+      <div id="tooltip" class="hidden"></div>
+      <div id="dialogue" class="hidden">
+        <span id="dialogue-speaker">Nara</span>
+        <p id="dialogue-text"></p>
+      </div>
+      <div id="title-screen" class="overlay">
+        <h1>THE LAST LIGHT</h1>
+        <p class="tagline">Nara &amp; the Keeper's Last Night</p>
+        <p class="brief">Gull Rock's lighthouse has stood dark for three nights, and the ships
+        still come. You are <b>Nara</b>, the new keeper. Search the shore, find what
+        the old keeper left behind, and light the great lamp before dawn — while
+        <b>Pip</b>, the lighthouse cat, watches every move you make.</p>
+        <button id="begin-button">▶ &nbsp;BEGIN THE NIGHT</button>
+        <p class="controls">Mouse — click a glowing hotspot &nbsp;·&nbsp; click an inventory item, then a hotspot, to use it<br>
+        TAB — cycle hotspots &nbsp;·&nbsp; ENTER — use the hovered hotspot &nbsp;·&nbsp; 1–6 — pick an item &nbsp;·&nbsp; ESC — put it away &nbsp;·&nbsp; M — mute</p>
+      </div>
+      <div id="win-screen" class="overlay hidden">
+        <h1 class="good">THE LIGHT IS HOME</h1>
+        <p class="tagline">Dawn breaks over Gull Rock</p>
+        <p class="brief">The beam sweeps out over the water, and the ships turn toward it, one by
+        one. Pip purrs on his barrel. Nara is a lighthouse keeper now — for real,
+        this time.</p>
+        <div id="win-stats" class="stats"></div>
+        <button id="again-button">↻ &nbsp;KEEP THE LIGHT AGAIN</button>
+        <p class="controls">Press R to play again.</p>
+      </div>
+    </div>
+  </main>
+
+  <section id="inventory-bar">
+    <label>INVENTORY</label>
+    <div id="inventory"></div>
+    <p id="inventory-hint">Click an item to hold it, then click a hotspot to use it there.</p>
+  </section>
+
+  <section id="journal-bar">
+    <label>KEEPER'S JOURNAL</label>
+    <ul id="journal"></ul>
+  </section>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
